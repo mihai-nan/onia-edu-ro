@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#0a1d31" name="theme-color"/>
-<meta content="Seria de trei cursuri Învățare Automată, anul IV, Facultatea de Automatică și Calculatoare, 2026–2027: optimizare, rețele convoluționale și aplicații Computer Vision." name="description"/>
+<meta content="Seria de patru cursuri Învățare Automată, anul IV, Facultatea de Automatică și Calculatoare, 2026–2027: optimizare, rețele convoluționale, aplicații Computer Vision și arhitectura Transformer." name="description"/>
 <title>Învățare Automată · Seria cursurilor · AC 2026–2027</title>
 <style>
         :root {
@@ -180,7 +180,7 @@
 
         .cards {
             display: grid;
-            grid-template-columns:repeat(3, minmax(0, 1fr));
+            grid-template-columns:repeat(2, minmax(0, 1fr));
             gap: 19px
         }
 
@@ -304,12 +304,18 @@
             font-size: 20px
         }
 
-        .course.three {
-            background: #fbfcfd
+        .visual.four {
+            background: linear-gradient(140deg, #eaf3ff, #d6e7fa)
         }
 
-        .course.three .action {
-            color: #708698
+        .four .num {
+            color: #295a9a;
+            background: #ffffffa9
+        }
+
+        .course:focus-visible {
+            outline: 3px solid #2563c7;
+            outline-offset: 4px
         }
 
         .more {
@@ -362,14 +368,6 @@
         @media (max-width: 1000px) {
             .cards {
                 grid-template-columns:1fr 1fr
-            }
-
-            .course.three {
-                grid-column: 1 / -1
-            }
-
-            .course.three .visual {
-                height: 165px
             }
 
             .hero h1 {
@@ -439,10 +437,10 @@
 </div>
 <div class="hero">
 <div class="year">ANUL IV · SERIA DE CURSURI</div>
-<h1>Învățare Automată<br/><em>De la fundamente la viziune</em></h1>
-<p>Un parcurs în trei module, cu explicații matematice, demonstrații vizuale, simulatoare interactive și
+<h1>Învățare Automată<br/><em>De la fundamente la Transformer</em></h1>
+<p>Un parcurs în patru module, cu explicații matematice, demonstrații vizuale, simulatoare interactive și
                 exemple Python/PyTorch, construite într-o identitate vizuală unitară.</p></div>
-<div class="summary"><span><b>03</b> cursuri în serie</span><span><b>03</b> materiale disponibile</span></div>
+<div class="summary"><span><b>04</b> cursuri în serie</span><span><b>04</b> materiale disponibile</span></div>
 </div>
 </header>
 <main class="area">
@@ -450,7 +448,7 @@
 <div>
 <div class="eyebrow">ALEGE CURSUL</div>
 <h2>Materialele cursului</h2></div>
-<p>Selectează unul dintre cele trei materiale interactive asociate cursului.</p></div>
+<p>Selectează unul dintre cele patru materiale interactive asociate cursului.</p></div>
 <div class="cards">
 <a class="course" href="curs_01_fundamente_optimizare/index.html">
 <div class="visual one">
@@ -517,6 +515,32 @@
                     arhitecturi moderne și exemple PyTorch.</p>
 <div class="topics">12 capitole · galerii vizuale · arhitecturi YOLO/DETR/Mask2Former · autoevaluare
                 </div>
+<div class="action"><span>Deschide cursul</span><span aria-hidden="true">↗</span></div>
+</div>
+</a>
+<a class="course" href="curs_13_transformer/index.html">
+<div class="visual four">
+<div class="num">CURS 13</div>
+<svg viewBox="0 0 380 170" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><marker id="tf-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#527fb9"/></marker></defs>
+<g stroke="#729bcd" stroke-width="1.5" fill="#f7fbff">
+<rect x="83" y="46" width="91" height="100" rx="10"/><rect x="206" y="24" width="91" height="122" rx="10"/>
+</g>
+<g fill="#e1efff" stroke="#5486bd" stroke-width="1.5">
+<rect x="94" y="58" width="69" height="26" rx="5"/><rect x="94" y="101" width="69" height="32" rx="5"/>
+<rect x="217" y="35" width="69" height="23" rx="5"/><rect x="217" y="72" width="69" height="23" rx="5"/><rect x="217" y="107" width="69" height="26" rx="5"/>
+</g>
+<g stroke="#527fb9" stroke-width="2" marker-end="url(#tf-arrow)">
+<path d="M128.5 101V86"/><path d="M251.5 107V97"/><path d="M251.5 72V60"/><path d="M163 71H190V83H215"/><path d="M128.5 160V147"/><path d="M251.5 160V147"/>
+</g>
+<g font-family="Inter, Segoe UI, sans-serif" font-size="8.5" font-weight="650" text-anchor="middle" fill="#295a9a">
+<text x="128.5" y="69">Feed-forward</text><text x="128.5" y="121">Self-attention</text><text x="251.5" y="49">Feed-forward</text><text x="251.5" y="86">Cross-attention</text><text x="251.5" y="122">Masked self-attn</text><text x="128.5" y="39" font-size="10">ENCODER</text><text x="251.5" y="17" font-size="10">DECODER</text>
+</g></svg>
+</div>
+<div class="course-body"><span class="status">DISPONIBIL · INTERACTIV</span>
+<h3>Arhitectura Transformer</h3>
+<p>Explorează embedding-urile, codificarea pozițională, self-attention, blocurile encoder–decoder, măștile și generarea autoregresivă, prin exemple numerice pas cu pas.</p>
+<div class="topics">13 demonstrații interactive · harta arhitecturii · cod Python/PyTorch</div>
 <div class="action"><span>Deschide cursul</span><span aria-hidden="true">↗</span></div>
 </div>
 </a>

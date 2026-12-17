@@ -1,0 +1,96 @@
+/* Transformer adopts the series' shared visual identity, retaining semantic
+   green/purple/amber colors inside the demonstrations. */
+body.ia-course-transformer {
+    --navy: var(--ia-navy);
+    --navy-dark: var(--ia-navy);
+    --blue: var(--ia-blue);
+    --blue-dark: #1b4f96;
+    --blue-light: var(--ia-blue-soft);
+    --ink: var(--ia-ink);
+    --muted: var(--ia-secondary);
+    --line: var(--ia-border);
+    --bg: var(--ia-background);
+    --paper: var(--ia-surface);
+    --radius: 16px;
+    --shadow: 0 14px 37px rgba(18, 45, 85, .045);
+    background: var(--bg);
+    color: var(--ink);
+}
+html { background: #f8fafd; }
+.ia-course-transformer .app {grid-template-columns:263px minmax(0,1fr);}
+.ia-course-transformer .sidebar {padding:0 12px 14px;z-index:30;scrollbar-color:#35537d var(--ia-navy);}
+.ia-course-transformer .brand {text-decoration:none;color:#f3f7ff;gap:13px;padding:24px 9px;border-bottom:1px solid #ffffff17;}
+.ia-course-transformer .brand strong {font-size:14px;font-weight:760;line-height:1.4;}
+.ia-course-transformer .brand small {font-size:11px;color:#94aecf;margin-top:4px;}
+.ia-course-transformer .brand-emblem {width:47px;height:44px;flex:none;background:linear-gradient(135deg,#3179d9,#1e4f9c);border:1px solid #ffffff2e;border-radius:12px;display:grid;place-items:center;font-size:18px;font-weight:800;letter-spacing:-1px;position:relative;}
+.ia-course-transformer .emblem-dot {position:absolute;width:6px;height:6px;border-radius:50%;background:#75a7ea;right:8px;top:8px;}
+.ia-course-transformer .ma-side-home {display:block;text-decoration:none;padding:9px 12px;margin:12px 5px 0;border:1px solid;border-radius:8px;font-size:12px;font-weight:650;}
+.ia-course-transformer .course {padding:18px 9px 16px;}
+.ia-course-transformer .course span,.ia-course-transformer .nav-group header {color:#94aecf;font-weight:750;letter-spacing:.07em;}
+.ia-course-transformer .nav-btn {color:#b6c6df;padding:9px 10px;font-weight:560;}
+.ia-course-transformer .nav-btn .nav-icon {color:#83b6ff;}
+.ia-course-transformer .nav-btn:hover {background:#1c3869;color:#fff;}
+.ia-course-transformer .nav-btn.active {background:#1a3c71;color:#fff;box-shadow:inset 3px 0 #76aaff;}
+.ia-course-transformer .sidebar-foot {color:#94aecf;}
+.ia-course-transformer .ma-course-switcher {flex-direction:row;gap:12px;}
+.ia-course-transformer .ma-course-tabs {gap:6px;flex-wrap:wrap;}
+.ia-course-transformer .ma-tab {padding:9px 10px;font-size:11.5px;}
+.ia-course-transformer .ma-material-strip {display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px clamp(16px,3vw,34px);border-bottom:1px solid;font-size:12px;font-weight:550;}
+.ia-course-transformer .ma-material-return {display:inline-flex;align-items:center;text-decoration:none;border:1px solid;border-radius:9px;padding:8px 11px;font-size:12px;font-weight:650;}
+.ia-course-transformer .ml-language {flex-direction:row;gap:4px;}
+.ia-course-transformer .topbar {padding:12px clamp(16px,2.4vw,36px);min-height:60px;}
+.ia-course-transformer .breadcrumbs {color:#566b85;font-size:11px;font-weight:650;letter-spacing:.035em;}
+.ia-course-transformer .workspace {padding:25px clamp(16px,2.4vw,36px) 15px;}
+.ia-course-transformer .section-label {color:#2563c7;font-weight:750;font-size:12px;letter-spacing:.06em;text-transform:uppercase;}
+.ia-course-transformer h1 {color:#102a52;font-weight:800;letter-spacing:-.04em;font-size:clamp(28px,2.65vw,40px);}
+.ia-course-transformer .page-title p {font-size:14px;line-height:1.65;color:#566b85;}
+.ia-course-transformer .panel-header {padding:15px 18px;background:#fff;}
+.ia-course-transformer .panel-header h2 {color:#102a52;font-weight:750;font-size:17px;}
+.ia-course-transformer .primary,.ia-course-transformer .secondary,.ia-course-transformer .quiet-btn,.ia-course-transformer .icon-btn {border-radius:10px;}
+.ia-course-transformer .takeaway {background:#eaf3ff;border-color:#cbdcf2;}
+.ia-course-transformer .arch-diagram,.ia-course-transformer .arch-guide,.ia-course-transformer .arch-params {border-color:var(--ia-border);border-radius:12px;}
+.ia-course-transformer .arch-diagram {background:#f8fafd;}
+.ia-course-transformer .arch-svg {max-height:80vh;}
+.ia-course-transformer .arch-guide ol {line-height:1.65;}
+.ia-course-transformer.presentation .app {grid-template-columns:minmax(0,1fr);}
+.ia-course-transformer.presentation .ma-course-switcher,.ia-course-transformer.presentation .ma-material-strip {display:none;}
+@media (min-width:1101px) and (max-width:1280px) {
+    .ia-course-transformer .app {grid-template-columns:230px minmax(0,1fr);}
+    .ia-course-transformer.presentation .app {grid-template-columns:minmax(0,1fr);}
+}
+@media (min-width:681px) and (max-width:1100px) {
+    .ia-course-transformer .app {grid-template-columns:220px minmax(0,1fr);}
+    .ia-course-transformer.presentation .app {grid-template-columns:minmax(0,1fr);}
+    .ia-course-transformer .ma-course-tabs {width:100%;}
+}
+@media(max-width:680px) {
+    .ia-course-transformer .app {display:block;}
+    .ia-course-transformer .sidebar.open {width:263px;height:100dvh;}
+    .ia-course-transformer .ma-course-tabs {flex-wrap:nowrap;}
+    .ia-course-transformer .ma-material-strip {padding:8px 12px;gap:6px;}
+    .ia-course-transformer .ma-material-strip .ma-material-label {display:none;}
+    .ia-course-transformer .ml-language-row {width:100%;justify-content:space-between;}
+    .ia-course-transformer .topbar {padding:8px 12px;}
+    .ia-course-transformer .workspace {padding:16px 12px;}
+    .ia-course-transformer .page-head {flex-wrap:wrap;}
+    .ia-course-transformer .page-nav {padding-top:0;}
+    .ia-course-transformer .top-actions {flex-wrap:wrap;}
+    .ia-course-transformer .arch-svg {max-height:none;}
+}
+/* Preserve familiar code-first reading order on narrower screens. */
+@media(max-width:1100px) {
+    .ia-course-transformer .visual-panel {grid-row:auto;}
+}
+@media print {
+    .ia-course-transformer .app {display:block;}
+    .ia-course-transformer .sidebar,.ia-course-transformer .ma-course-switcher,
+    .ia-course-transformer .ma-material-strip,.ia-course-transformer .top-actions,
+    .ia-course-transformer .page-nav,.ia-course-transformer .step-controls {display:none!important;}
+    .ia-course-transformer .learning-grid {display:block;}
+    .ia-course-transformer .codebox {max-height:none;overflow:visible;}
+}
+
+@media (min-width:681px) and (max-width:1100px) {
+    .ia-course-transformer .arch-diagram {overflow-x:auto;}
+    .ia-course-transformer .arch-svg {min-width:670px;max-height:none;}
+}
